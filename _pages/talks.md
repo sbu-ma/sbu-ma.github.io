@@ -8,7 +8,8 @@ author_profile: true
 ## Selected Invited Talks
 
 <ul class="news-list">
-  <li><span class="news-date">10/2026</span><span><strong>Seeing Structure in Time: Interpretable, Generalizable, and Causality-Aware Time Series Learning</strong> — NJIT</span></li>
+  <li><span class="news-date">10/2026</span><span><strong>When Structure Matters: Structure-Aware Learning for Interpretable and Reliable AI</strong> — University of Waterloo</span></li>
+  <li><span class="news-date">10/2026</span><span><strong>Seeing Structure in Time: Interpretable, Generalizable, and Causality-Aware Time Series Learning</strong> — NJIT [<a href="{{ '/files/Seeing_Structure_in_Time_NJIT.pdf' | relative_url }}">Slides</a>]</span></li>
   <li><span class="news-date">03/2026</span><span><strong>Towards Interpretable Time Series Foundation Models</strong> — University of Delaware</span></li>
   <li><span class="news-date">04/2025</span><span><strong>Latent graph discovery</strong> — 3rd LoG-NYC Workshop</span></li>
   <li><span class="news-date">01/2025</span><span><strong>Graph and time series foundation models</strong> — Brookhaven National Laboratory (BNL)</span></li>

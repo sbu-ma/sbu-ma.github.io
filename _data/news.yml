@@ -2,7 +2,13 @@
 # The About page shows the first `site.data.news` items up to the limit set in _pages/about.md.
 - date: "10/2026"
   new: true
-  text: 'Glad to give an invited talk on "Seeing Structure in Time: Interpretable, Generalizable, and Causality-Aware Time Series Learning" at NJIT.'
+  text: 'I will give an invited talk titled "When Structure Matters: Structure-Aware Learning for Interpretable and Reliable AI" at University of Waterloo.'
+- date: "10/2026"
+  new: true
+  text: 'I am co-organizing a mini-symposium at SIAM NNP2026: ["Geometry for Modern AI: Representations, Reasoning, and Learning on Structured Manifolds"](https://siamnnp2026.sciencesconf.org/program/graphic/date/2026-10-24).'
+- date: "10/2026"
+  new: true
+  text: 'Glad to give an invited talk on "Seeing Structure in Time: Interpretable, Generalizable, and Causality-Aware Time Series Learning" at NJIT. Slides are posted [here](/files/Seeing_Structure_in_Time_NJIT.pdf).'
 - date: "05/2026"
   new: true
   text: "Two papers are accepted by KDD, one is accepted by AMIA as a poster."

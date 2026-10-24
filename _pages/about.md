@@ -13,7 +13,9 @@ I am an assistant professor in the Department of [Biomedical Informatics](https:
 
 Previously, I was a staff research scientist at IBM T. J. Watson Research Center (2016–2023) and a researcher at IBM Research–Tokyo (2015–2016). I received my Ph.D. from the University of Tokyo, M.S. from Peking University, and B.E. from Tsinghua University.
 
-My research interests include machine learning, natural language processing and biomedical informatics, with a current focus on deep graph learning. Profiles: [BMI](https://bmi.stonybrookmedicine.edu/people/tengfei_ma) · [AI Institute](https://ai.stonybrook.edu/people/faculty/TengfeiMa) · [Google Scholar](https://scholar.google.com/citations?user=9OvNakkAAAAJ&hl=en)
+My research interests include machine learning, natural language processing and biomedical informatics, with a current focus on deep graph learning. 
+
+Organizational Profiles: [BMI](https://bmi.stonybrookmedicine.edu/people/tengfei_ma) · [AI Institute](https://ai.stonybrook.edu/people/faculty/TengfeiMa) · [Google Scholar](https://scholar.google.com/citations?user=9OvNakkAAAAJ&hl=en)
 
 **Email:** Tengfei.Ma (at) stonybrook (dot) edu &nbsp;or&nbsp; Tengfei.Ma (at) stonybrookmedicine (dot) edu
 
