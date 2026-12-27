@@ -6,6 +6,14 @@
 #   selected: true  -> also listed under "Selected publications" on the Research page
 #   links: list of {name, url} (optional)   note: award / oral / footnote text (optional)
 # Order within a year = order in this file (newest first).
+- title: 'HyperGuide: Hyperbolic Guidance for Efficient Multi-Step Reasoning in Large Language Models'
+  authors: Yuyu Liu, Haotian Xu, Yanan He, Sarang Rajendra Patil, Mengjia Xu, Tengfei Ma
+  venue: The Fifteenth International Conference on Learning Representations (ICLR)
+  venue_short: ICLR 2027
+  year: 2027
+  type: conference
+  topics:
+  - language
 - title: 'Guided Permutation Scoring (GPS): Option-Order Permutation for Multiple-Choice Question Answering'
   authors: Md Shahrar Fatemi, Zhan Shi, Klaus Mueller, Tengfei Ma
   venue: The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP) Findings
@@ -112,6 +120,15 @@
   year: 2026
   type: conference
   topics:
+  - language
+- title: 'HIBERT: A Hybrid Clustering BERT for Interpretable Opioid Overdose Risk Prediction'
+  authors: Z Ding, X Dong, Y Liu, Tengfei Ma, X Zhao, R Wong, RN Rosenthal, F Wang
+  venue: AMIA Annual Symposium Proceedings, p. 303
+  venue_short: AMIA 2025
+  year: 2025
+  type: conference
+  topics:
+  - health
   - language
 - title: 'Self-Supervised Learning on Molecular Graphs: A Systematic Investigation of Masking Design'
   authors: Jiannan Yang, Veronika Thost, Tengfei Ma
